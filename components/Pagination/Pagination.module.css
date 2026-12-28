@@ -1,0 +1,20 @@
+/* <nav>: Previous, «Page 2 of 4», Next.
+   Previous і Next — <ButtonLink variant="secondary">;
+   на першій і останній сторінці — <Button variant="secondary" disabled>. */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.info {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+}
+
+/* Номер поточної сторінки: <strong> всередині .info */
+.info strong {
+  color: var(--color-text);
+}
